@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spin &amp; Rush — Ranges Preflop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigation des ranges">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">♠</div>
+        <div class="brand-text">
+          <h1>Spin &amp; Rush</h1>
+          <span>Ranges Preflop</span>
+        </div>
+        <button class="icon-btn collapse-btn" id="toggle-sidebar-btn" title="Réduire le panneau (B)" aria-label="Réduire le panneau">
+          ⟨
+        </button>
+      </header>
+
+      <section class="control-block">
+        <div class="block-header">
+          <span class="block-label">Format</span>
+          <kbd class="kbd-hint">F</kbd>
+        </div>
+        <div class="segmented segmented-2" id="format-selector" role="tablist" aria-label="Format de table"></div>
+      </section>
+
+      <section class="control-block">
+        <div class="block-header">
+          <span class="block-label">Stack Size</span>
+          <span class="kbd-group"><kbd class="kbd-hint">1</kbd><kbd class="kbd-hint">2</kbd><kbd class="kbd-hint">3</kbd></span>
+        </div>
+        <div class="segmented segmented-3" id="stack-selector" role="tablist" aria-label="Taille de stack"></div>
+        <p class="stack-note hidden" id="stack-note"></p>
+      </section>
+
+      <section class="control-block">
+        <div class="block-header">
+          <span class="block-label">Ma Position</span>
+          <span class="kbd-group"><kbd class="kbd-hint">Q</kbd><kbd class="kbd-hint">W</kbd><kbd class="kbd-hint">E</kbd></span>
+        </div>
+
+        <div class="mini-table-wrap">
+          <div class="mini-table" id="mini-table" aria-hidden="true">
+            <div class="table-felt">SPIN</div>
+          </div>
+          <div class="position-pills" id="position-selector" role="tablist" aria-label="Position à table"></div>
+        </div>
+      </section>
+
+      <section class="control-block actions-block">
+        <div class="block-header">
+          <span class="block-label">Situation / Action</span>
+          <span class="kbd-group"><kbd class="kbd-hint">↑</kbd><kbd class="kbd-hint">↓</kbd></span>
+        </div>
+        <div class="action-groups" id="action-groups"></div>
+      </section>
+
+      <footer class="sidebar-footer">
+        <button class="ghost-btn" id="reset-btn" title="Revenir à l'action par défaut (R)">
+          ↺ Action défaut <kbd>R</kbd>
+        </button>
+        <button class="ghost-btn" id="help-btn" title="Raccourcis clavier (?)">
+          ? Raccourcis
+        </button>
+      </footer>
+    </aside>
+
+    <main class="stage">
+      <header class="stage-bar">
+        <div class="stage-bar-left">
+          <button class="icon-btn expand-btn hidden" id="expand-sidebar-btn" title="Afficher le panneau (B)" aria-label="Afficher le panneau">
+            ⟩
+          </button>
+          <div class="spot-title-wrap">
+            <div class="breadcrumb" id="breadcrumb"></div>
+            <p class="spot-hint" id="spot-hint"></p>
+          </div>
+        </div>
+
+        <div class="stage-bar-right">
+          <div class="quick-nav">
+            <button class="nav-pill" id="prev-spot-btn" title="Spot précédent (↑)">↑ Préc.</button>
+            <button class="nav-pill" id="next-spot-btn" title="Spot suivant (↓)">↓ Suiv.</button>
+          </div>
+          <button class="nav-pill accent-pill" id="zoom-btn" title="Agrandir / Plein écran (Z)">⛶ Zoom</button>
+        </div>
+      </header>
+
+      <div class="viewer-frame" id="viewer-frame">
+        <div class="chart-card" id="chart-card">
+          <img id="range-img" alt="Tableau de range" />
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal Zoom -->
+  <div class="modal-backdrop hidden" id="zoom-modal" role="dialog" aria-modal="true" aria-label="Range agrandie">
+    <div class="zoom-toolbar">
+      <span id="zoom-caption"></span>
+      <button class="nav-pill" id="close-zoom-btn">Fermer (Échap)</button>
+    </div>
+    <img id="zoom-img" alt="Tableau de range agrandi" />
+  </div>
+
+  <!-- Modal Raccourcis -->
+  <div class="modal-backdrop hidden" id="help-modal" role="dialog" aria-modal="true" aria-label="Raccourcis clavier">
+    <div class="help-dialog">
+      <div class="help-header">
+        <h2>Raccourcis clavier</h2>
+        <button class="icon-btn" id="close-help-btn" aria-label="Fermer">✕</button>
+      </div>
+      <ul class="shortcut-list">
+        <li><span>Changer de format (3-Max / HU)</span><kbd>F</kbd></li>
+        <li><span>Stack 10 BB / 15 BB / 25 BB</span><span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span></li>
+        <li><span>Position BTN / SB / BB (ou SB / BB)</span><span><kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd></span></li>
+        <li><span>Spot précédent / suivant</span><span><kbd>↑</kbd> <kbd>↓</kbd></span></li>
+        <li><span>Action par défaut (Open / First)</span><kbd>R</kbd></li>
+        <li><span>Zoom / Plein écran</span><kbd>Z</kbd></li>
+        <li><span>Masquer / afficher le menu</span><kbd>B</kbd></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="ranges-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
