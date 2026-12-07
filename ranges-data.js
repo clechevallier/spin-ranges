@@ -5,6 +5,7 @@ window.RANGES_CONFIG = {
       label: "3-Max",
       subtitle: "3 joueurs",
       stacks: [
+        { id: "5bb", label: "5 BB", sourceStack: "5bb" },
         { id: "10bb", label: "10 BB", sourceStack: "10bb" },
         { id: "15bb", label: "15 BB", sourceStack: "15bb" },
         { id: "25bb", label: "25 BB", sourceStack: "25bb" }
@@ -20,6 +21,7 @@ window.RANGES_CONFIG = {
       label: "Heads-Up",
       subtitle: "2 joueurs",
       stacks: [
+        { id: "5bb", label: "5 BB", sourceStack: "5bb" },
         { id: "10bb", label: "10 BB", sourceStack: "10bb" },
         { id: "15bb", label: "15 BB", sourceStack: "16bb", note: "Ranges 16bb" },
         { id: "25bb", label: "25 BB", sourceStack: "25bb" }
@@ -46,6 +48,7 @@ window.RANGES_CONFIG = {
                 label: "Open (First-in)",
                 hint: "Premier de parole au BTN",
                 files: {
+                  "5bb": "assets/ranges/3max/5bb/BTN/5bb_BTN.png",
                   "10bb": "assets/ranges/3max/10bb/BTN/10bb_BTN.png",
                   "15bb": "assets/ranges/3max/15bb/BTN/15bb_BTN.png",
                   "25bb": "assets/ranges/3max/25bb/BTN/25bb_BTN.png"
@@ -114,6 +117,7 @@ window.RANGES_CONFIG = {
                 label: "BTN Fold (Open SB)",
                 hint: "BTN passe, action en BvB",
                 files: {
+                  "5bb": "assets/ranges/3max/5bb/SB/5bb_SB.png",
                   "10bb": "assets/ranges/3max/10bb/SB/10bb_SB.png",
                   "15bb": "assets/ranges/3max/15bb/SB/15bb_SB.png",
                   "25bb": "assets/ranges/3max/25bb/SB/25bb_SB.png"
@@ -210,6 +214,7 @@ window.RANGES_CONFIG = {
                 label: "BTN Min-raise",
                 hint: "BTN min-raise, SB fold",
                 files: {
+                  "5bb": "assets/ranges/3max/5bb/BB/5bb_BTN_2.0bb_BB.png",
                   "10bb": "assets/ranges/3max/10bb/BB/10bb_BB_vs_mr_BTN.png",
                   "15bb": "assets/ranges/3max/15bb/BB/15bb_BB_vs_mr_BTN.png",
                   "25bb": "assets/ranges/3max/25bb/BB/25bb_BB_vs_mr_BTN.png"
@@ -307,6 +312,7 @@ window.RANGES_CONFIG = {
                 label: "Open (First-in)",
                 hint: "Premier de parole en HU",
                 files: {
+                  "5bb": "assets/ranges/hu/5bb/SB/5bb_SB.png",
                   "10bb": "assets/ranges/hu/10bb/SB/10bb_SB.png",
                   "15bb": "assets/ranges/hu/16bb/SB/16bb_SB.png",
                   "25bb": "assets/ranges/hu/25bb/SB/25bb_SB.png"
@@ -324,6 +330,7 @@ window.RANGES_CONFIG = {
                 label: "vs Iso Non-AI",
                 hint: "BB iso non all-in après notre limp",
                 files: {
+                  "5bb": "assets/ranges/hu/5bb/SB/5bb_SB_vs_iso_NAI.png",
                   "10bb": "assets/ranges/hu/10bb/SB/10bb_SB_vs_iso_NAI.png",
                   "15bb": "assets/ranges/hu/16bb/SB/16bb_SB_vs_iso_NAI.png",
                   "25bb": "assets/ranges/hu/25bb/SB/25bb_SB_vs_iso_NAI.png"
@@ -334,6 +341,7 @@ window.RANGES_CONFIG = {
                 label: "vs Iso All-in",
                 hint: "BB iso all-in après notre limp",
                 files: {
+                  "5bb": "assets/ranges/hu/5bb/SB/5bb_SB_vs_iso_AI.png",
                   "10bb": "assets/ranges/hu/10bb/SB/10bb_SB_vs_iso_AI.png",
                   "15bb": "assets/ranges/hu/16bb/SB/16bb_SB_vs_iso_AI.png",
                   "25bb": "assets/ranges/hu/25bb/SB/25bb_SB_vs_iso_AI.png"
@@ -374,6 +382,7 @@ window.RANGES_CONFIG = {
                 label: "SB Limp",
                 hint: "SB complète sa blind",
                 files: {
+                  "5bb": "assets/ranges/hu/5bb/BB/5bb_BB_v_Limp.png",
                   "10bb": "assets/ranges/hu/10bb/BB/10bb_BB_vs_Limp.png",
                   "15bb": "assets/ranges/hu/16bb/BB/16bb_BB_vs_Limp.png",
                   "25bb": "assets/ranges/hu/25bb/BB/25bb_BB_vs_Limp.png"

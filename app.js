@@ -43,7 +43,7 @@
     if (hash) {
       const [fmt, stk, pos, spot] = hash.split("/");
       if (CFG.formats[fmt]) state.format = fmt;
-      if (stk && ["10bb", "15bb", "25bb"].includes(stk)) state.stack = stk;
+      if (stk && ["5bb", "10bb", "15bb", "25bb"].includes(stk)) state.stack = stk;
       if (pos) state.position = pos;
       if (spot) state.spotId = spot;
       normalizeState();
@@ -54,7 +54,7 @@
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
       if (saved && typeof saved === "object") {
         if (CFG.formats[saved.format]) state.format = saved.format;
-        if (["10bb", "15bb", "25bb"].includes(saved.stack)) state.stack = saved.stack;
+        if (["5bb", "10bb", "15bb", "25bb"].includes(saved.stack)) state.stack = saved.stack;
         if (saved.position) state.position = saved.position;
         if (saved.spotId) state.spotId = saved.spotId;
         if (typeof saved.sidebarCollapsed === "boolean") {
@@ -430,12 +430,15 @@
         setFormat(state.format === "3max" ? "hu" : "3max");
         break;
       case "1":
-        setStack("10bb");
+        setStack("5bb");
         break;
       case "2":
-        setStack("15bb");
+        setStack("10bb");
         break;
       case "3":
+        setStack("15bb");
+        break;
+      case "4":
         setStack("25bb");
         break;
       case "q": {

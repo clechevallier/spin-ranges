@@ -180,6 +180,10 @@ html, body {
   grid-template-columns: repeat(3, 1fr);
 }
 
+.segmented-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
 .seg-btn {
   border: 1px solid transparent;
   background: transparent;
